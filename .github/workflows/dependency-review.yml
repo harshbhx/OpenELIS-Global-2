@@ -25,4 +25,4 @@ jobs:
           fail-on-severity: high
           # The action checks only runtime dependencies unless told otherwise,
           # which would let vulnerable build and test tooling through.
-          fail-on-scopes: runtime, development
+          fail-on-scopes: runtime, development, unknown
